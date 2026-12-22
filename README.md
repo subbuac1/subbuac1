@@ -1,7 +1,10 @@
 - 👋 Hi, I’m Subbu and working as a content lead at Shardeum, an L1 blockchain
-- 👀 I’m interested in decentralization, investment, AI, transhumanism, bio-tech, fabs, robotics, and other frontier technologies
+- 👨‍💻 I specialize and have experience in:
+  - technical writing, business writing, academic writing in topics across blockchain, capital markets investment, fintech etc.
+  - user access provisioning and testing
+  - leading & managing content marketing teams
+- 👀 I am interested in frontier technologies that transform lives including AI, bio-tech, chips, robotics, and the concept of transhumanism
 - 🌱 I have authored plenty of pages on Github, created and merged PRs despite not having technical background
-- 💞️ I’m looking to collaborate with like minded people. For example, someone who prefers texting over talking.
 - 📫 How to reach me email @ subbu.ac1@gmail.com
 
 <!---
