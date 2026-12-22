@@ -1,9 +1,9 @@
 👋 Hi, I’m Subbu and working as a content lead at Shardeum, an L1 blockchain
 
 👨‍💻 I specialize and have experience in:
-  - technical writing, business writing, academic writing in topics across blockchain, capital markets, investment and fintech.
-  - user access provisioning and testing
-  - leading & managing content marketing teams
+  - Technical writing, business writing, academic writing in topics across blockchain, capital markets, investment and fintech.
+  - User access provisioning and testing
+  - Leading & operating content marketing teams
 
 👀 I am interested in frontier technologies that transform lives including AI, bio-tech, chips and robotics.
 
