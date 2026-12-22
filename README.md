@@ -9,7 +9,7 @@
 
 🌱 I have authored plenty of pages on Github, created and merged PRs despite not having a technical background
 
-📫 Connect with me by email @ subbu.ac1@gmail.com
+🔗 Connect with me by email @ subbu.ac1@gmail.com
 
 <!---
 subbuac1/subbuac1 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
